@@ -1,0 +1,13 @@
+{
+  "name": "ahmadox-store-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Responsive AhmadOx Store gadget storefront",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
